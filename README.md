@@ -19,7 +19,7 @@
 |---|---|
 | ![Home](assets/previews/preview-1.png) | ![Road recording](assets/previews/preview-2.png) |
 | ![Admin map](assets/previews/preview-3.png) | ![Issue card](assets/previews/preview-4.png) |
-| ![Contacts](assets/previews/preview-5.png) | ![Ledger proof](assets/previews/preview-6.png) |
+| ![Contacts](assets/previews/preview-5.png) | ![Blockchain ledger](assets/previews/preview-6.png) |
 
 ## Built with
 
